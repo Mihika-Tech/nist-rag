@@ -2,7 +2,10 @@
 name = "ragapp"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["pydantic>=2"]
+dependencies = [
+    "pydantic>=2",
+    "pymupdf>=2.3",
+]
 
 [project.optional-dependencies]
 dev = ["pytest"]

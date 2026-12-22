@@ -1,8 +1,7 @@
 # Scope
 
 ## Goal
-A question-answering assistant over [CORPUS] that cites the exact passages it used,
-with a measured evaluation, not just a demo.
+A question-answering assistant over four NIST cybersecurity publications (CSF 2.0, SP 800-61r3, SP 800-63-4, SP 800-63B-4) that cites the exact passages it used, with a measured evaluation, not just a demo.
 
 ## In scope
 - Text-based PDFs, ingestion → chunking → embeddings → retrieval → cited answers
